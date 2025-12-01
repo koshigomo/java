@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\tomcat10\\lib\\jsp-api.jar"
+    ]
+}
